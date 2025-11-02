@@ -1,0 +1,17 @@
+{
+"plugin": {
+"name": "smbbackup",
+"prettyName": "SMB NAS Backup",
+"author": "Ray Kain",
+"description": "Backup FPP media/config to an SMB share (NAS) with username/password and optional remote subdirectory.",
+"homepage": "",
+"version": "1.0.0",
+"framework": 1,
+"ui": [
+{
+"name": "SMB NAS Backup",
+"file": "index.php"
+}
+]
+}
+}
